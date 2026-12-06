@@ -1,0 +1,218 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.carcompare"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->D:\CarCompare\app\src\main\AndroidManifest.xml:4:5-67
+11-->D:\CarCompare\app\src\main\AndroidManifest.xml:4:22-64
+12
+13    <permission
+13-->[androidx.core:core:1.12.0] D:\Android\Gradle\caches\transforms-3\a14286efec01bb915914436c8d4e1dde\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+14        android:name="com.example.carcompare.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+14-->[androidx.core:core:1.12.0] D:\Android\Gradle\caches\transforms-3\a14286efec01bb915914436c8d4e1dde\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+15        android:protectionLevel="signature" />
+15-->[androidx.core:core:1.12.0] D:\Android\Gradle\caches\transforms-3\a14286efec01bb915914436c8d4e1dde\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+16
+17    <uses-permission android:name="com.example.carcompare.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+17-->[androidx.core:core:1.12.0] D:\Android\Gradle\caches\transforms-3\a14286efec01bb915914436c8d4e1dde\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+17-->[androidx.core:core:1.12.0] D:\Android\Gradle\caches\transforms-3\a14286efec01bb915914436c8d4e1dde\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+18
+19    <application
+19-->D:\CarCompare\app\src\main\AndroidManifest.xml:6:5-24:19
+20        android:allowBackup="true"
+20-->D:\CarCompare\app\src\main\AndroidManifest.xml:7:9-35
+21        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+21-->[androidx.core:core:1.12.0] D:\Android\Gradle\caches\transforms-3\a14286efec01bb915914436c8d4e1dde\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+22        android:debuggable="true"
+23        android:extractNativeLibs="false"
+24        android:icon="@android:drawable/sym_def_app_icon"
+24-->D:\CarCompare\app\src\main\AndroidManifest.xml:8:9-58
+25        android:label="Steer Wheeling"
+25-->D:\CarCompare\app\src\main\AndroidManifest.xml:9:9-39
+26        android:supportsRtl="true"
+26-->D:\CarCompare\app\src\main\AndroidManifest.xml:10:9-35
+27        android:theme="@style/Theme.CarCompare" >
+27-->D:\CarCompare\app\src\main\AndroidManifest.xml:11:9-48
+28        <activity
+28-->D:\CarCompare\app\src\main\AndroidManifest.xml:12:9-23:20
+29            android:name="com.example.carcompare.MainActivity"
+29-->D:\CarCompare\app\src\main\AndroidManifest.xml:13:13-41
+30            android:exported="true"
+30-->D:\CarCompare\app\src\main\AndroidManifest.xml:14:13-36
+31            android:label="Steer Wheeling"
+31-->D:\CarCompare\app\src\main\AndroidManifest.xml:15:13-43
+32            android:theme="@style/Theme.CarCompare"
+32-->D:\CarCompare\app\src\main\AndroidManifest.xml:16:13-52
+33            android:windowSoftInputMode="adjustResize" >
+33-->D:\CarCompare\app\src\main\AndroidManifest.xml:17:13-55
+34            <intent-filter>
+34-->D:\CarCompare\app\src\main\AndroidManifest.xml:18:13-22:29
+35                <action android:name="android.intent.action.MAIN" />
+35-->D:\CarCompare\app\src\main\AndroidManifest.xml:19:17-69
+35-->D:\CarCompare\app\src\main\AndroidManifest.xml:19:25-66
+36
+37                <category android:name="android.intent.category.LAUNCHER" />
+37-->D:\CarCompare\app\src\main\AndroidManifest.xml:21:17-77
+37-->D:\CarCompare\app\src\main\AndroidManifest.xml:21:27-74
+38            </intent-filter>
+39        </activity>
+40
+41        <service
+41-->[androidx.credentials:credentials-play-services-auth:1.2.1] D:\Android\Gradle\caches\transforms-3\ded676cb5e59bff50b11a46bef9e43b7\transformed\jetified-credentials-play-services-auth-1.2.1\AndroidManifest.xml:24:9-32:19
+42            android:name="androidx.credentials.playservices.CredentialProviderMetadataHolder"
+42-->[androidx.credentials:credentials-play-services-auth:1.2.1] D:\Android\Gradle\caches\transforms-3\ded676cb5e59bff50b11a46bef9e43b7\transformed\jetified-credentials-play-services-auth-1.2.1\AndroidManifest.xml:25:13-94
+43            android:enabled="true"
+43-->[androidx.credentials:credentials-play-services-auth:1.2.1] D:\Android\Gradle\caches\transforms-3\ded676cb5e59bff50b11a46bef9e43b7\transformed\jetified-credentials-play-services-auth-1.2.1\AndroidManifest.xml:26:13-35
+44            android:exported="false" >
+44-->[androidx.credentials:credentials-play-services-auth:1.2.1] D:\Android\Gradle\caches\transforms-3\ded676cb5e59bff50b11a46bef9e43b7\transformed\jetified-credentials-play-services-auth-1.2.1\AndroidManifest.xml:27:13-37
+45            <meta-data
+45-->[androidx.credentials:credentials-play-services-auth:1.2.1] D:\Android\Gradle\caches\transforms-3\ded676cb5e59bff50b11a46bef9e43b7\transformed\jetified-credentials-play-services-auth-1.2.1\AndroidManifest.xml:29:13-31:104
+46                android:name="androidx.credentials.CREDENTIAL_PROVIDER_KEY"
+46-->[androidx.credentials:credentials-play-services-auth:1.2.1] D:\Android\Gradle\caches\transforms-3\ded676cb5e59bff50b11a46bef9e43b7\transformed\jetified-credentials-play-services-auth-1.2.1\AndroidManifest.xml:30:17-76
+47                android:value="androidx.credentials.playservices.CredentialProviderPlayServicesImpl" />
+47-->[androidx.credentials:credentials-play-services-auth:1.2.1] D:\Android\Gradle\caches\transforms-3\ded676cb5e59bff50b11a46bef9e43b7\transformed\jetified-credentials-play-services-auth-1.2.1\AndroidManifest.xml:31:17-101
+48        </service>
+49
+50        <activity
+50-->[androidx.credentials:credentials-play-services-auth:1.2.1] D:\Android\Gradle\caches\transforms-3\ded676cb5e59bff50b11a46bef9e43b7\transformed\jetified-credentials-play-services-auth-1.2.1\AndroidManifest.xml:34:9-41:20
+51            android:name="androidx.credentials.playservices.HiddenActivity"
+51-->[androidx.credentials:credentials-play-services-auth:1.2.1] D:\Android\Gradle\caches\transforms-3\ded676cb5e59bff50b11a46bef9e43b7\transformed\jetified-credentials-play-services-auth-1.2.1\AndroidManifest.xml:35:13-76
+52            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
+52-->[androidx.credentials:credentials-play-services-auth:1.2.1] D:\Android\Gradle\caches\transforms-3\ded676cb5e59bff50b11a46bef9e43b7\transformed\jetified-credentials-play-services-auth-1.2.1\AndroidManifest.xml:36:13-87
+53            android:enabled="true"
+53-->[androidx.credentials:credentials-play-services-auth:1.2.1] D:\Android\Gradle\caches\transforms-3\ded676cb5e59bff50b11a46bef9e43b7\transformed\jetified-credentials-play-services-auth-1.2.1\AndroidManifest.xml:37:13-35
+54            android:exported="false"
+54-->[androidx.credentials:credentials-play-services-auth:1.2.1] D:\Android\Gradle\caches\transforms-3\ded676cb5e59bff50b11a46bef9e43b7\transformed\jetified-credentials-play-services-auth-1.2.1\AndroidManifest.xml:38:13-37
+55            android:fitsSystemWindows="true"
+55-->[androidx.credentials:credentials-play-services-auth:1.2.1] D:\Android\Gradle\caches\transforms-3\ded676cb5e59bff50b11a46bef9e43b7\transformed\jetified-credentials-play-services-auth-1.2.1\AndroidManifest.xml:39:13-45
+56            android:theme="@style/Theme.Hidden" >
+56-->[androidx.credentials:credentials-play-services-auth:1.2.1] D:\Android\Gradle\caches\transforms-3\ded676cb5e59bff50b11a46bef9e43b7\transformed\jetified-credentials-play-services-auth-1.2.1\AndroidManifest.xml:40:13-48
+57        </activity>
+58        <activity
+58-->[com.google.android.gms:play-services-auth:21.0.0] D:\Android\Gradle\caches\transforms-3\be70d3b158b83ca1c6ee2fbcef5d4fbc\transformed\jetified-play-services-auth-21.0.0\AndroidManifest.xml:23:9-27:75
+59            android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity"
+59-->[com.google.android.gms:play-services-auth:21.0.0] D:\Android\Gradle\caches\transforms-3\be70d3b158b83ca1c6ee2fbcef5d4fbc\transformed\jetified-play-services-auth-21.0.0\AndroidManifest.xml:24:13-93
+60            android:excludeFromRecents="true"
+60-->[com.google.android.gms:play-services-auth:21.0.0] D:\Android\Gradle\caches\transforms-3\be70d3b158b83ca1c6ee2fbcef5d4fbc\transformed\jetified-play-services-auth-21.0.0\AndroidManifest.xml:25:13-46
+61            android:exported="false"
+61-->[com.google.android.gms:play-services-auth:21.0.0] D:\Android\Gradle\caches\transforms-3\be70d3b158b83ca1c6ee2fbcef5d4fbc\transformed\jetified-play-services-auth-21.0.0\AndroidManifest.xml:26:13-37
+62            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+62-->[com.google.android.gms:play-services-auth:21.0.0] D:\Android\Gradle\caches\transforms-3\be70d3b158b83ca1c6ee2fbcef5d4fbc\transformed\jetified-play-services-auth-21.0.0\AndroidManifest.xml:27:13-72
+63        <!--
+64            Service handling Google Sign-In user revocation. For apps that do not integrate with
+65            Google Sign-In, this service will never be started.
+66        -->
+67        <service
+67-->[com.google.android.gms:play-services-auth:21.0.0] D:\Android\Gradle\caches\transforms-3\be70d3b158b83ca1c6ee2fbcef5d4fbc\transformed\jetified-play-services-auth-21.0.0\AndroidManifest.xml:33:9-37:51
+68            android:name="com.google.android.gms.auth.api.signin.RevocationBoundService"
+68-->[com.google.android.gms:play-services-auth:21.0.0] D:\Android\Gradle\caches\transforms-3\be70d3b158b83ca1c6ee2fbcef5d4fbc\transformed\jetified-play-services-auth-21.0.0\AndroidManifest.xml:34:13-89
+69            android:exported="true"
+69-->[com.google.android.gms:play-services-auth:21.0.0] D:\Android\Gradle\caches\transforms-3\be70d3b158b83ca1c6ee2fbcef5d4fbc\transformed\jetified-play-services-auth-21.0.0\AndroidManifest.xml:35:13-36
+70            android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION"
+70-->[com.google.android.gms:play-services-auth:21.0.0] D:\Android\Gradle\caches\transforms-3\be70d3b158b83ca1c6ee2fbcef5d4fbc\transformed\jetified-play-services-auth-21.0.0\AndroidManifest.xml:36:13-107
+71            android:visibleToInstantApps="true" />
+71-->[com.google.android.gms:play-services-auth:21.0.0] D:\Android\Gradle\caches\transforms-3\be70d3b158b83ca1c6ee2fbcef5d4fbc\transformed\jetified-play-services-auth-21.0.0\AndroidManifest.xml:37:13-48
+72
+73        <activity
+73-->[com.google.android.gms:play-services-base:18.0.1] D:\Android\Gradle\caches\transforms-3\c586a70fea18e95acdabfc03810c6e2b\transformed\jetified-play-services-base-18.0.1\AndroidManifest.xml:20:9-22:45
+74            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+74-->[com.google.android.gms:play-services-base:18.0.1] D:\Android\Gradle\caches\transforms-3\c586a70fea18e95acdabfc03810c6e2b\transformed\jetified-play-services-base-18.0.1\AndroidManifest.xml:20:19-85
+75            android:exported="false"
+75-->[com.google.android.gms:play-services-base:18.0.1] D:\Android\Gradle\caches\transforms-3\c586a70fea18e95acdabfc03810c6e2b\transformed\jetified-play-services-base-18.0.1\AndroidManifest.xml:22:19-43
+76            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+76-->[com.google.android.gms:play-services-base:18.0.1] D:\Android\Gradle\caches\transforms-3\c586a70fea18e95acdabfc03810c6e2b\transformed\jetified-play-services-base-18.0.1\AndroidManifest.xml:21:19-78
+77
+78        <meta-data
+78-->[com.google.android.gms:play-services-basement:18.2.0] D:\Android\Gradle\caches\transforms-3\50307c9ffbc079996e35d257a9a3b1b8\transformed\jetified-play-services-basement-18.2.0\AndroidManifest.xml:21:9-23:69
+79            android:name="com.google.android.gms.version"
+79-->[com.google.android.gms:play-services-basement:18.2.0] D:\Android\Gradle\caches\transforms-3\50307c9ffbc079996e35d257a9a3b1b8\transformed\jetified-play-services-basement-18.2.0\AndroidManifest.xml:22:13-58
+80            android:value="@integer/google_play_services_version" />
+80-->[com.google.android.gms:play-services-basement:18.2.0] D:\Android\Gradle\caches\transforms-3\50307c9ffbc079996e35d257a9a3b1b8\transformed\jetified-play-services-basement-18.2.0\AndroidManifest.xml:23:13-66
+81
+82        <activity
+82-->[androidx.compose.ui:ui-test-manifest:1.6.4] D:\Android\Gradle\caches\transforms-3\001d2add6132caa199a497f4255fa5e8\transformed\jetified-ui-test-manifest-1.6.4\AndroidManifest.xml:23:9-25:39
+83            android:name="androidx.activity.ComponentActivity"
+83-->[androidx.compose.ui:ui-test-manifest:1.6.4] D:\Android\Gradle\caches\transforms-3\001d2add6132caa199a497f4255fa5e8\transformed\jetified-ui-test-manifest-1.6.4\AndroidManifest.xml:24:13-63
+84            android:exported="true" />
+84-->[androidx.compose.ui:ui-test-manifest:1.6.4] D:\Android\Gradle\caches\transforms-3\001d2add6132caa199a497f4255fa5e8\transformed\jetified-ui-test-manifest-1.6.4\AndroidManifest.xml:25:13-36
+85        <activity
+85-->[androidx.compose.ui:ui-tooling-android:1.6.4] D:\Android\Gradle\caches\transforms-3\27e9adcd8828d71e4add0c1426697a87\transformed\jetified-ui-tooling-release\AndroidManifest.xml:23:9-25:39
+86            android:name="androidx.compose.ui.tooling.PreviewActivity"
+86-->[androidx.compose.ui:ui-tooling-android:1.6.4] D:\Android\Gradle\caches\transforms-3\27e9adcd8828d71e4add0c1426697a87\transformed\jetified-ui-tooling-release\AndroidManifest.xml:24:13-71
+87            android:exported="true" />
+87-->[androidx.compose.ui:ui-tooling-android:1.6.4] D:\Android\Gradle\caches\transforms-3\27e9adcd8828d71e4add0c1426697a87\transformed\jetified-ui-tooling-release\AndroidManifest.xml:25:13-36
+88
+89        <provider
+89-->[androidx.emoji2:emoji2:1.3.0] D:\Android\Gradle\caches\transforms-3\cb9b2c9794e29334b563418490aa1569\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+90            android:name="androidx.startup.InitializationProvider"
+90-->[androidx.emoji2:emoji2:1.3.0] D:\Android\Gradle\caches\transforms-3\cb9b2c9794e29334b563418490aa1569\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:25:13-67
+91            android:authorities="com.example.carcompare.androidx-startup"
+91-->[androidx.emoji2:emoji2:1.3.0] D:\Android\Gradle\caches\transforms-3\cb9b2c9794e29334b563418490aa1569\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:26:13-68
+92            android:exported="false" >
+92-->[androidx.emoji2:emoji2:1.3.0] D:\Android\Gradle\caches\transforms-3\cb9b2c9794e29334b563418490aa1569\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:27:13-37
+93            <meta-data
+93-->[androidx.emoji2:emoji2:1.3.0] D:\Android\Gradle\caches\transforms-3\cb9b2c9794e29334b563418490aa1569\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+94                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+94-->[androidx.emoji2:emoji2:1.3.0] D:\Android\Gradle\caches\transforms-3\cb9b2c9794e29334b563418490aa1569\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:30:17-75
+95                android:value="androidx.startup" />
+95-->[androidx.emoji2:emoji2:1.3.0] D:\Android\Gradle\caches\transforms-3\cb9b2c9794e29334b563418490aa1569\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:31:17-49
+96            <meta-data
+96-->[androidx.lifecycle:lifecycle-process:2.7.0] D:\Android\Gradle\caches\transforms-3\dd9d4a6cc5f94577724b96d932fc3436\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:29:13-31:52
+97                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+97-->[androidx.lifecycle:lifecycle-process:2.7.0] D:\Android\Gradle\caches\transforms-3\dd9d4a6cc5f94577724b96d932fc3436\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:30:17-78
+98                android:value="androidx.startup" />
+98-->[androidx.lifecycle:lifecycle-process:2.7.0] D:\Android\Gradle\caches\transforms-3\dd9d4a6cc5f94577724b96d932fc3436\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:31:17-49
+99            <meta-data
+99-->[androidx.profileinstaller:profileinstaller:1.3.1] D:\Android\Gradle\caches\transforms-3\911a39746c49d3761ac936ffa1365532\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+100                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+100-->[androidx.profileinstaller:profileinstaller:1.3.1] D:\Android\Gradle\caches\transforms-3\911a39746c49d3761ac936ffa1365532\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+101                android:value="androidx.startup" />
+101-->[androidx.profileinstaller:profileinstaller:1.3.1] D:\Android\Gradle\caches\transforms-3\911a39746c49d3761ac936ffa1365532\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+102        </provider>
+103
+104        <receiver
+104-->[androidx.profileinstaller:profileinstaller:1.3.1] D:\Android\Gradle\caches\transforms-3\911a39746c49d3761ac936ffa1365532\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+105            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+105-->[androidx.profileinstaller:profileinstaller:1.3.1] D:\Android\Gradle\caches\transforms-3\911a39746c49d3761ac936ffa1365532\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+106            android:directBootAware="false"
+106-->[androidx.profileinstaller:profileinstaller:1.3.1] D:\Android\Gradle\caches\transforms-3\911a39746c49d3761ac936ffa1365532\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+107            android:enabled="true"
+107-->[androidx.profileinstaller:profileinstaller:1.3.1] D:\Android\Gradle\caches\transforms-3\911a39746c49d3761ac936ffa1365532\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+108            android:exported="true"
+108-->[androidx.profileinstaller:profileinstaller:1.3.1] D:\Android\Gradle\caches\transforms-3\911a39746c49d3761ac936ffa1365532\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+109            android:permission="android.permission.DUMP" >
+109-->[androidx.profileinstaller:profileinstaller:1.3.1] D:\Android\Gradle\caches\transforms-3\911a39746c49d3761ac936ffa1365532\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+110            <intent-filter>
+110-->[androidx.profileinstaller:profileinstaller:1.3.1] D:\Android\Gradle\caches\transforms-3\911a39746c49d3761ac936ffa1365532\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+111                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+111-->[androidx.profileinstaller:profileinstaller:1.3.1] D:\Android\Gradle\caches\transforms-3\911a39746c49d3761ac936ffa1365532\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+111-->[androidx.profileinstaller:profileinstaller:1.3.1] D:\Android\Gradle\caches\transforms-3\911a39746c49d3761ac936ffa1365532\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+112            </intent-filter>
+113            <intent-filter>
+113-->[androidx.profileinstaller:profileinstaller:1.3.1] D:\Android\Gradle\caches\transforms-3\911a39746c49d3761ac936ffa1365532\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+114                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+114-->[androidx.profileinstaller:profileinstaller:1.3.1] D:\Android\Gradle\caches\transforms-3\911a39746c49d3761ac936ffa1365532\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+114-->[androidx.profileinstaller:profileinstaller:1.3.1] D:\Android\Gradle\caches\transforms-3\911a39746c49d3761ac936ffa1365532\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+115            </intent-filter>
+116            <intent-filter>
+116-->[androidx.profileinstaller:profileinstaller:1.3.1] D:\Android\Gradle\caches\transforms-3\911a39746c49d3761ac936ffa1365532\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+117                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+117-->[androidx.profileinstaller:profileinstaller:1.3.1] D:\Android\Gradle\caches\transforms-3\911a39746c49d3761ac936ffa1365532\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+117-->[androidx.profileinstaller:profileinstaller:1.3.1] D:\Android\Gradle\caches\transforms-3\911a39746c49d3761ac936ffa1365532\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+118            </intent-filter>
+119            <intent-filter>
+119-->[androidx.profileinstaller:profileinstaller:1.3.1] D:\Android\Gradle\caches\transforms-3\911a39746c49d3761ac936ffa1365532\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+120                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+120-->[androidx.profileinstaller:profileinstaller:1.3.1] D:\Android\Gradle\caches\transforms-3\911a39746c49d3761ac936ffa1365532\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+120-->[androidx.profileinstaller:profileinstaller:1.3.1] D:\Android\Gradle\caches\transforms-3\911a39746c49d3761ac936ffa1365532\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+121            </intent-filter>
+122        </receiver>
+123    </application>
+124
+125</manifest>

@@ -1,0 +1,14 @@
+R_DEF: Internal format may change without notice
+local
+drawable ic_logo_honda
+drawable ic_logo_hyundai
+drawable ic_logo_mitsubishi
+drawable ic_logo_nissan
+drawable ic_logo_toyota
+drawable img_axio_hybrid
+drawable img_byd_atto3
+drawable img_corolla_cross
+drawable img_vezel_ehev
+drawable img_xtrail_hybrid
+string app_name
+style Theme.CarCompare

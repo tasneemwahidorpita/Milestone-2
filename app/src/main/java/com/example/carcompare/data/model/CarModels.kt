@@ -1,0 +1,32 @@
+package com.example.carcompare.data.model
+
+data class CarVariantItem(
+    val id: Int,
+    val brandName: String,
+    val modelName: String,
+    val variantName: String,
+    val year: Int,
+    val bodyType: String,
+    val fuelType: String,
+    val transmission: String,
+    val engineCc: Int,
+    val horsepowerPs: Double,
+    val mileageKmpl: Double,
+    val bootSpaceL: Int,
+    val groundClearanceMm: Int,
+    val basePriceBdt: Double,
+    val lowestShowroomPriceBdt: Double,
+    val dealerCount: Int,
+    val condition: String = "RECONDITIONED",
+    val auctionGrade: String = "Grade 4.5",
+    val reviewText: String = "",
+    val airbagsCount: Int = 7,
+    val safetyStars: Double = 5.0,
+    val features: Map<String, String> = emptyMap(),
+    val imageUrl: String = "",
+    val interiorImageUrl: String = "",
+    val rearImageUrl: String = "",
+    val brandLogoUrl: String = "",
+    val drawableResId: Int = 0,
+    val brandLogoResId: Int = 0
+)
